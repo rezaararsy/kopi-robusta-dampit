@@ -4,355 +4,754 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kopi Robusta Dampit — Cita Rasa Lereng Semeru</title>
-  <meta name="description" content="Kopi Robusta Dampit asli Kabupaten Malang. Green bean, roasted bean, dan kopi bubuk dari kebun di lereng Gunung Semeru." />
-  <meta name="theme-color" content="#FF4B33" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><ellipse cx='50' cy='50' rx='32' ry='44' fill='%23FF4B33' transform='rotate(30 50 50)'/><path d='M38 18 Q62 50 38 82' stroke='%232B1A14' stroke-width='6' fill='none' transform='rotate(30 50 50)'/></svg>" />
+  <meta name="description" content="Kopi Robusta Dampit asli Kabupaten Malang. Green bean, roasted bean, fine robusta honey, dan kopi bubuk dari kebun rakyat di lereng Gunung Semeru." />
+  <meta name="theme-color" content="#160F0C" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><ellipse cx='50' cy='50' rx='32' ry='44' fill='%23C84228' transform='rotate(30 50 50)'/><path d='M38 18 Q62 50 38 82' stroke='%23160F0C' stroke-width='6' fill='none' transform='rotate(30 50 50)'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <!-- NAVBAR -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#beranda" class="logo">
-        <span class="logo-bean"></span>
-        <span>Robusta<strong>Dampit</strong></span>
+      <a href="#beranda" class="logo" aria-label="Beranda Kopi Robusta Dampit">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <ellipse cx="16" cy="16" rx="10" ry="13.5" transform="rotate(28 16 16)" fill="currentColor"/>
+            <path d="M12.5 5.5C18.5 12.5 13.5 19.5 19.5 26.5" stroke="#160F0C" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-word">Robusta <em>Dampit</em></span>
       </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#tentang">Tentang</a>
-        <a href="#produk">Produk</a>
-        <a href="#keunggulan">Keunggulan</a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#tentang">Terroir</a>
+        <a href="#produk">Katalog</a>
+        <a href="#keunggulan">Profil Rasa</a>
         <a href="#seduh">Cara Seduh</a>
         <a href="#testimoni">Testimoni</a>
-        <a href="#kontak" class="btn btn-sm">Pesan Sekarang</a>
+        <a href="#kontak" class="btn btn-nav">Pesan Kopi</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Buka menu">
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
 
-  <!-- HERO -->
-  <section class="hero" id="beranda">
-    <div class="container hero-inner">
-      <div class="hero-text reveal">
-        <span class="eyebrow">Asli Dampit · Kabupaten Malang</span>
-        <h1>Kopi Robusta <span class="accent">Dampit</span>,<br />Kuat dari Lereng Semeru</h1>
-        <p>Dipetik merah dari kebun rakyat di ketinggian 500–900 mdpl, diolah dengan sepenuh hati untuk menghadirkan rasa cokelat pekat, body tebal, dan aroma yang membangunkan pagi Anda.</p>
-        <div class="hero-cta">
-          <a href="#produk" class="btn">Lihat Produk</a>
-          <a href="#tentang" class="btn btn-outline">Kenali Dampit</a>
+  <main>
+    <!-- HERO: Full-bleed Volcanic Espresso Editorial Split -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="mono-kicker">8°12'S 112°45'E · DAMPIT, KABUPATEN MALANG</p>
+          <h1>Kopi Robusta <em>Dampit</em>,<br />Kuat dari Lereng Semeru.</h1>
+          <p class="hero-lead">Dipetik merah dari kebun rakyat di ketinggian 500–900 mdpl, disangrai dalam batch kecil untuk menghadirkan karakter cokelat pekat, crema tebal, dan aroma hangat khas vulkanik Jawa Timur.</p>
+
+          <div class="hero-actions">
+            <a href="#produk" class="btn btn-primary">Jelajahi Katalog</a>
+            <a href="#tentang" class="link-arrow">Kenali Terroir Dampit <span aria-hidden="true">→</span></a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div>
+              <dt>500–900 mdpl</dt>
+              <dd>Ketinggian Lereng Semeru</dd>
+            </div>
+            <div>
+              <dt>100% Petik Merah</dt>
+              <dd>Sortasi Manual Petani</dd>
+            </div>
+            <div>
+              <dt>Fresh Roasted</dt>
+              <dd>Disangrai per Pesanan</dd>
+            </div>
+          </dl>
         </div>
-        <div class="hero-stats">
-          <div><strong>100%</strong><span>Robusta Dampit</span></div>
-          <div><strong>Petik Merah</strong><span>Biji Pilihan</span></div>
-          <div><strong>Fresh</strong><span>Roasting per Order</span></div>
+
+        <div class="hero-stage reveal">
+          <figure class="hero-photo-frame">
+            <img src="assets/hero-robusta.jpg" alt="Secangkir Kopi Robusta Dampit dengan crema tebal di atas batu vulkanik beserta biji kopi dan ceri merah" width="1152" height="864" />
+            <figcaption class="batch-ticket">
+              <div class="ticket-head">
+                <span>BATCH #DP-26</span>
+                <span>IG MALANG</span>
+              </div>
+              <strong>Robusta Natural &amp; Honey</strong>
+              <p>Dark Chocolate · Caramel · Earthy Spice</p>
+            </figcaption>
+          </figure>
         </div>
       </div>
-      <div class="hero-visual reveal">
-        <div class="cup">
-          <div class="steam"><span></span><span></span><span></span></div>
-          <div class="cup-body"><div class="coffee"></div></div>
-          <div class="cup-handle"></div>
-          <div class="saucer"></div>
-        </div>
-        <div class="bean b1"></div>
-        <div class="bean b2"></div>
-        <div class="bean b3"></div>
-        <div class="bean b4"></div>
-      </div>
-    </div>
-    <div class="wave"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C360,140 1080,0 1440,64 L1440,120 L0,120 Z" fill="#FFF6EE"/></svg></div>
-  </section>
 
-  <!-- TENTANG -->
-  <section class="section" id="tentang">
-    <div class="container about">
-      <div class="about-visual reveal">
-        <div class="mountain-card">
-          <svg viewBox="0 0 400 300" class="mountain-svg" aria-hidden="true">
-            <defs>
-              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#FF8A6E"/>
-                <stop offset="100%" stop-color="#FFD9C7"/>
-              </linearGradient>
-            </defs>
-            <rect width="400" height="300" fill="url(#sky)"/>
-            <circle cx="300" cy="80" r="34" fill="#FFF3D6"/>
-            <path d="M0,230 L120,90 L170,140 L230,60 L400,230 Z" fill="#7A3B2E"/>
-            <path d="M200,95 L230,60 L262,100 L245,92 L232,104 L218,92 Z" fill="#FFF6EE"/>
-            <path d="M0,250 Q100,200 200,240 T400,230 L400,300 L0,300 Z" fill="#3E2A20"/>
-            <path d="M0,270 Q120,235 240,265 T400,260 L400,300 L0,300 Z" fill="#2B1A14"/>
-            <g fill="#FF4B33">
-              <circle cx="60" cy="262" r="5"/><circle cx="72" cy="258" r="5"/><circle cx="66" cy="250" r="5"/>
-              <circle cx="320" cy="272" r="5"/><circle cx="332" cy="268" r="5"/><circle cx="326" cy="260" r="5"/>
-            </g>
-          </svg>
-          <div class="badge-floating">
-            <strong>IG</strong>
-            <span>Indikasi Geografis<br/>Kopi Robusta Dampit</span>
+      <!-- Origin Marquee Strip -->
+      <div class="origin-ribbon" aria-hidden="true">
+        <div class="ribbon-track">
+          <span>INDIKASI GEOGRAFIS KOPI ROBUSTA DAMPIT</span>
+          <span>✦</span>
+          <span>TANAH VULKANIK GUNUNG SEMERU</span>
+          <span>✦</span>
+          <span>PANEN PETIK MERAH 100%</span>
+          <span>✦</span>
+          <span>NATURAL · HONEY · FULL-WASH</span>
+          <span>✦</span>
+          <span>FRESH ROASTED PER ORDER</span>
+          <span>✦</span>
+          <span>INDIKASI GEOGRAFIS KOPI ROBUSTA DAMPIT</span>
+          <span>✦</span>
+          <span>TANAH VULKANIK GUNUNG SEMERU</span>
+          <span>✦</span>
+          <span>PANEN PETIK MERAH 100%</span>
+          <span>✦</span>
+          <span>NATURAL · HONEY · FULL-WASH</span>
+          <span>✦</span>
+          <span>FRESH ROASTED PER ORDER</span>
+          <span>✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG & TERROIR: Warm Parchment Asymmetric Magazine Spread -->
+    <section class="section section-parchment" id="tentang">
+      <div class="container terroir-grid">
+        <div class="terroir-media reveal">
+          <div class="photo-primary">
+            <img src="assets/dampit-semeru.jpg" alt="Kebun kopi robusta rakyat di Dampit dengan latar belakang Gunung Semeru pada pagi hari" loading="lazy" width="1152" height="864" />
+          </div>
+          <div class="photo-inset">
+            <img src="assets/green-beans.jpg" alt="Biji kopi hijau Robusta Dampit disortir manual di atas tampah bambu" loading="lazy" width="1152" height="864" />
+          </div>
+          <div class="ig-seal" aria-label="Sertifikasi Indikasi Geografis Kopi Robusta Dampit">
+            <span class="seal-code">IG</span>
+            <span class="seal-text">Indikasi Geografis<br /><strong>Malang · Semeru</strong></span>
           </div>
         </div>
-      </div>
-      <div class="about-text reveal">
-        <span class="eyebrow">Tentang Kami</span>
-        <h2>Dari Kebun Rakyat Dampit ke Cangkir Anda</h2>
-        <p>Dampit adalah kecamatan di selatan Kabupaten Malang, Jawa Timur, yang sejak era kolonial dikenal sebagai salah satu sentra kopi robusta terbesar di Indonesia. Tanah vulkanik dari Gunung Semeru, curah hujan yang cukup, serta iklim tropis menjadikan robusta Dampit memiliki karakter yang khas.</p>
-        <p>Kami bekerja langsung dengan petani lokal, memastikan setiap biji dipetik saat merah sempurna, dijemur di bawah matahari, lalu disortir tangan sebelum disangrai.</p>
-        <ul class="check-list">
-          <li>Bermitra langsung dengan petani Dampit</li>
-          <li>Proses natural &amp; full-wash tersedia</li>
-          <li>Sortasi manual, bebas biji cacat</li>
-        </ul>
-      </div>
-    </div>
-  </section>
 
-  <!-- PRODUK -->
-  <section class="section section-alt" id="produk">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Produk Kami</span>
-        <h2>Pilih Robusta Dampit Favorit Anda</h2>
-        <p>Tersedia dalam beberapa bentuk untuk penikmat rumahan, kafe, hingga roaster.</p>
-      </div>
+        <div class="terroir-content reveal">
+          <p class="eyebrow">Warisan &amp; Terroir</p>
+          <h2>Dari Kebun Rakyat Dampit ke Cangkir Pagi Anda</h2>
+          <p>Dampit di selatan Kabupaten Malang telah dikenal sejak era kolonial sebagai jantung kopi robusta Jawa Timur. Abu vulkanik Gunung Semeru, naungan pohon sengon, dan iklim tropis lereng selatan melahirkan biji dengan kepadatan dan karakter rasa yang sulit ditiru wilayah lain.</p>
+          <p>Kami bermitra langsung bersama kelompok tani lokal. Setiap ceri dipanen saat merah matang penuh, dijemur di para-para hingga kadar air ideal, lalu disortir tangan sebelum masuk ruang sangrai.</p>
 
-      <div class="filter" id="filter">
-        <button class="active" data-filter="all">Semua</button>
-        <button data-filter="roasted">Roasted Bean</button>
-        <button data-filter="bubuk">Bubuk</button>
-        <button data-filter="green">Green Bean</button>
-      </div>
-
-      <div class="product-grid" id="productGrid">
-        <article class="product-card reveal" data-cat="roasted">
-          <div class="product-img pack pack-red"><span>ROASTED<br/>BEAN</span></div>
-          <div class="product-body">
-            <span class="tag">Medium-Dark Roast</span>
-            <h3>Robusta Dampit Natural</h3>
-            <p>Notes: dark chocolate, caramel, earthy. Body tebal, cocok untuk espresso &amp; tubruk.</p>
-            <div class="product-foot">
-              <div class="price">Rp 65.000 <small>/ 250 g</small></div>
-              <a class="btn btn-sm order-btn" data-product="Robusta Dampit Natural Roasted Bean 250g" href="#kontak">Pesan</a>
+          <div class="terroir-ledger">
+            <div class="ledger-cell">
+              <span class="ledger-label">Elevasi</span>
+              <strong>500 – 900 mdpl</strong>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">Varietas</span>
+              <strong>Robusta BP &amp; Tugusari</strong>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">Pasca Panen</span>
+              <strong>Natural, Honey, Full-Wash</strong>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">Standar Mutu</span>
+              <strong>Grade 1 · Sortasi Manual</strong>
             </div>
           </div>
-        </article>
 
-        <article class="product-card reveal" data-cat="roasted">
-          <div class="product-img pack pack-dark"><span>FINE<br/>ROBUSTA</span></div>
-          <div class="product-body">
-            <span class="tag">Medium Roast</span>
-            <h3>Fine Robusta Dampit</h3>
-            <p>Petik merah, proses honey. Notes: brown sugar, nutty, low bitterness. Nikmat untuk manual brew.</p>
-            <div class="product-foot">
-              <div class="price">Rp 85.000 <small>/ 250 g</small></div>
-              <a class="btn btn-sm order-btn" data-product="Fine Robusta Dampit 250g" href="#kontak">Pesan</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product-card reveal" data-cat="bubuk">
-          <div class="product-img pack pack-cream"><span>KOPI<br/>BUBUK</span></div>
-          <div class="product-body">
-            <span class="tag">Gilingan Halus</span>
-            <h3>Kopi Bubuk Dampit Tubruk</h3>
-            <p>Digiling halus khusus kopi tubruk dan moka pot. Aroma kuat, ampas cepat mengendap.</p>
-            <div class="product-foot">
-              <div class="price">Rp 45.000 <small>/ 250 g</small></div>
-              <a class="btn btn-sm order-btn" data-product="Kopi Bubuk Dampit Tubruk 250g" href="#kontak">Pesan</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product-card reveal" data-cat="bubuk">
-          <div class="product-img pack pack-red2"><span>KOPI<br/>SUSU</span></div>
-          <div class="product-body">
-            <span class="tag">Blend Siap Seduh</span>
-            <h3>Dampit Blend Kopi Susu</h3>
-            <p>Racikan robusta Dampit yang pas dipadukan susu &amp; gula aren. Favorit kedai kopi kekinian.</p>
-            <div class="product-foot">
-              <div class="price">Rp 55.000 <small>/ 250 g</small></div>
-              <a class="btn btn-sm order-btn" data-product="Dampit Blend Kopi Susu 250g" href="#kontak">Pesan</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product-card reveal" data-cat="green">
-          <div class="product-img pack pack-green"><span>GREEN<br/>BEAN</span></div>
-          <div class="product-body">
-            <span class="tag">Grade 1 · Natural</span>
-            <h3>Green Bean Robusta Dampit</h3>
-            <p>Untuk roaster &amp; kafe. Kadar air 12%, defect rendah, ukuran screen 16–18.</p>
-            <div class="product-foot">
-              <div class="price">Rp 95.000 <small>/ kg</small></div>
-              <a class="btn btn-sm order-btn" data-product="Green Bean Robusta Dampit 1kg" href="#kontak">Pesan</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product-card reveal" data-cat="green">
-          <div class="product-img pack pack-green2"><span>FINE<br/>GREEN</span></div>
-          <div class="product-body">
-            <span class="tag">Fine Robusta · Honey</span>
-            <h3>Green Bean Fine Robusta</h3>
-            <p>100% petik merah dengan proses honey. Cocok untuk kompetisi dan menu signature.</p>
-            <div class="product-foot">
-              <div class="price">Rp 140.000 <small>/ kg</small></div>
-              <a class="btn btn-sm order-btn" data-product="Green Bean Fine Robusta 1kg" href="#kontak">Pesan</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- KEUNGGULAN -->
-  <section class="section dark" id="keunggulan">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Mengapa Robusta Dampit?</span>
-        <h2>Karakter yang Tak Tergantikan</h2>
-      </div>
-      <div class="feature-grid">
-        <div class="feature reveal">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24"><path d="M3 20 L10 8 L13 13 L16 9 L21 20 Z"/></svg>
-          </div>
-          <h3>Tanah Vulkanik Semeru</h3>
-          <p>Mineral alami dari abu vulkanik memberi kedalaman rasa dan body yang tebal.</p>
-        </div>
-        <div class="feature reveal">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></svg>
-          </div>
-          <h3>Petik Merah</h3>
-          <p>Hanya cherry matang sempurna yang dipanen agar rasa manis alami keluar maksimal.</p>
-        </div>
-        <div class="feature reveal">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 2 C6 8 6 14 12 22 C18 14 18 8 12 2 Z"/></svg>
-          </div>
-          <h3>Kafein Tinggi</h3>
-          <p>Kandungan kafein robusta ±2× arabika — teman setia untuk hari yang panjang.</p>
-        </div>
-        <div class="feature reveal">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24"><path d="M4 12 L10 18 L20 6"/></svg>
-          </div>
-          <h3>Fresh Roasted</h3>
-          <p>Disangrai setelah pesanan masuk, dikemas dengan one-way valve agar aroma terjaga.</p>
-        </div>
-      </div>
-
-      <div class="taste reveal">
-        <h3>Profil Rasa</h3>
-        <div class="taste-row"><span>Body</span><div class="bar"><i data-w="90"></i></div></div>
-        <div class="taste-row"><span>Cokelat</span><div class="bar"><i data-w="85"></i></div></div>
-        <div class="taste-row"><span>Pahit</span><div class="bar"><i data-w="70"></i></div></div>
-        <div class="taste-row"><span>Manis</span><div class="bar"><i data-w="55"></i></div></div>
-        <div class="taste-row"><span>Asam</span><div class="bar"><i data-w="20"></i></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CARA SEDUH -->
-  <section class="section" id="seduh">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Panduan</span>
-        <h2>Cara Menyeduh Kopi Tubruk ala Dampit</h2>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><div class="step-num">1</div><h3>Takar</h3><p>Siapkan 12–15 g kopi bubuk (±2 sendok makan) untuk 150 ml air.</p></div>
-        <div class="step reveal"><div class="step-num">2</div><h3>Panaskan</h3><p>Didihkan air lalu diamkan ±30 detik hingga suhu 90–95°C.</p></div>
-        <div class="step reveal"><div class="step-num">3</div><h3>Tuang</h3><p>Tuang air perlahan, aduk 3–4 kali hingga bubuk terendam merata.</p></div>
-        <div class="step reveal"><div class="step-num">4</div><h3>Tunggu</h3><p>Diamkan 4 menit hingga ampas turun. Nikmati tanpa atau dengan gula aren.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONI -->
-  <section class="section section-alt" id="testimoni">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Testimoni</span>
-        <h2>Kata Mereka</h2>
-      </div>
-      <div class="testi-slider">
-        <div class="testi-track" id="testiTrack">
-          <blockquote class="testi">
-            <p>“Body-nya tebal banget, cocok buat base kopi susu di kedai saya. Pelanggan banyak yang repeat order.”</p>
-            <footer><span class="avatar">AR</span><div><strong>Andi R.</strong><small>Pemilik Kedai, Malang</small></div></footer>
-          </blockquote>
-          <blockquote class="testi">
-            <p>“Fine robusta-nya bikin kaget, manis dan nutty, nggak pahit sama sekali di V60. Recommended!”</p>
-            <footer><span class="avatar">SN</span><div><strong>Sinta N.</strong><small>Home Brewer, Surabaya</small></div></footer>
-          </blockquote>
-          <blockquote class="testi">
-            <p>“Green bean-nya konsisten, defect minim. Sudah langganan 6 bulan untuk roastery kami.”</p>
-            <footer><span class="avatar">BW</span><div><strong>Budi W.</strong><small>Roaster, Jakarta</small></div></footer>
+          <blockquote class="terroir-quote">
+            “Kopi yang jujur dimulai dari kebun yang dirawat sabar—dipetik hanya ketika ceri benar-benar merah di dahan.”
+            <cite>— Kemitraan Petani Kopi Dampit, Malang</cite>
           </blockquote>
         </div>
-        <div class="testi-dots" id="testiDots"></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- KONTAK / ORDER -->
-  <section class="section cta" id="kontak">
-    <div class="container cta-inner">
-      <div class="cta-text reveal">
-        <span class="eyebrow light">Pesan Sekarang</span>
-        <h2>Siap Mencicipi Robusta Dampit?</h2>
-        <p>Isi formulir di samping, pesanan Anda akan langsung terkirim ke WhatsApp kami. Melayani pengiriman ke seluruh Indonesia.</p>
-        <ul class="contact-list">
-          <li><b>Alamat</b> Kec. Dampit, Kabupaten Malang, Jawa Timur</li>
-          <li><b>WhatsApp</b> +62 812-3456-7890</li>
-          <li><b>Email</b> halo@robustadampit.id</li>
-          <li><b>Jam Buka</b> Senin–Sabtu, 08.00–17.00 WIB</li>
-        </ul>
+    <!-- PRODUK: Warm Linen Curated Catalog with Featured Spotlight -->
+    <section class="section section-linen" id="produk">
+      <div class="container">
+        <div class="catalog-header reveal">
+          <div>
+            <p class="eyebrow">Katalog Sangrai &amp; Panen</p>
+            <h2>Pilih Karakter Robusta Dampit Anda</h2>
+          </div>
+          <div class="filter" id="filter" role="tablist" aria-label="Filter kategori produk">
+            <button class="active" data-filter="all" role="tab" aria-selected="true">Semua <span class="count">6</span></button>
+            <button data-filter="roasted" role="tab" aria-selected="false">Roasted Bean <span class="count">2</span></button>
+            <button data-filter="bubuk" role="tab" aria-selected="false">Bubuk <span class="count">2</span></button>
+            <button data-filter="green" role="tab" aria-selected="false">Green Bean <span class="count">2</span></button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Featured Spotlight Card -->
+          <article class="product-card product-featured reveal" data-cat="roasted">
+            <div class="product-media">
+              <img src="assets/roasted-beans.jpg" alt="Biji kopi Fine Robusta Dampit proses honey di atas sendok cupping kuningan" loading="lazy" width="1152" height="864" />
+              <span class="media-badge badge-gold">Pilihan Utama · Honey Process</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="cat-label">Roasted Bean</span>
+                <div class="roast-meter" aria-label="Level sangrai Medium 3 dari 5">
+                  <span>Medium Roast</span>
+                  <i class="filled"></i><i class="filled"></i><i class="filled"></i><i></i><i></i>
+                </div>
+              </div>
+              <h3>Fine Robusta Dampit</h3>
+              <p>100% petik merah melalui proses honey yang lambat. Menghadirkan manis gula merah, karakter kacang panggang, dan kepahitan sangat lembut—mengejutkan saat diseduh manual brew maupun V60.</p>
+              <div class="notes-list">
+                <span>Brown Sugar</span>
+                <span>Roasted Nut</span>
+                <span>Low Bitterness</span>
+              </div>
+              <div class="product-foot">
+                <div class="price">Rp 85.000 <small>/ 250 g</small></div>
+                <a class="btn btn-sm order-btn" data-product="Fine Robusta Dampit 250g" href="#kontak">Pesan Varian Ini</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-cat="roasted">
+            <div class="product-media">
+              <img src="assets/hero-robusta.jpg" alt="Robusta Dampit Natural Medium-Dark Roast" loading="lazy" width="1152" height="864" />
+              <span class="media-badge badge-terracotta">Best Seller</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="cat-label">Roasted Bean</span>
+                <div class="roast-meter" aria-label="Level sangrai Medium-Dark 4 dari 5">
+                  <span>Med-Dark</span>
+                  <i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i><i></i>
+                </div>
+              </div>
+              <h3>Robusta Dampit Natural</h3>
+              <p>Profil klasik Dampit dengan body tebal dan crema pekat. Ideal untuk espresso rumahan, moka pot, maupun tubruk harian.</p>
+              <div class="notes-list">
+                <span>Dark Chocolate</span>
+                <span>Caramel</span>
+                <span>Earthy</span>
+              </div>
+              <div class="product-foot">
+                <div class="price">Rp 65.000 <small>/ 250 g</small></div>
+                <a class="btn btn-sm btn-outline-dark order-btn" data-product="Robusta Dampit Natural Roasted Bean 250g" href="#kontak">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-cat="bubuk">
+            <div class="product-media">
+              <img src="assets/brew-table.jpg" alt="Kopi Bubuk Dampit Tubruk siap seduh bersama gula aren" loading="lazy" width="1152" height="864" />
+              <span class="media-badge badge-espresso">Gilingan Halus</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="cat-label">Kopi Bubuk</span>
+                <div class="roast-meter" aria-label="Level sangrai Dark 4 dari 5">
+                  <span>Med-Dark</span>
+                  <i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i><i></i>
+                </div>
+              </div>
+              <h3>Kopi Bubuk Dampit Tubruk</h3>
+              <p>Digiling halus khusus seduhan tubruk tradisional. Aroma langsung merebak saat tersiram air panas, ampas cepat mengendap.</p>
+              <div class="notes-list">
+                <span>Bold Aroma</span>
+                <span>Cocoa</span>
+                <span>Clean Finish</span>
+              </div>
+              <div class="product-foot">
+                <div class="price">Rp 45.000 <small>/ 250 g</small></div>
+                <a class="btn btn-sm btn-outline-dark order-btn" data-product="Kopi Bubuk Dampit Tubruk 250g" href="#kontak">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-cat="bubuk">
+            <div class="product-media">
+              <img src="assets/hero-robusta.jpg" alt="Dampit Blend Kopi Susu Gula Aren" loading="lazy" width="1152" height="864" />
+              <span class="media-badge badge-terracotta">Favorit Kedai</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="cat-label">Blend Siap Seduh</span>
+                <div class="roast-meter" aria-label="Level sangrai Dark 5 dari 5">
+                  <span>Full City+</span>
+                  <i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i>
+                </div>
+              </div>
+              <h3>Dampit Blend Kopi Susu</h3>
+              <p>Diracik agar rasa kopinya tetap menonjol dan tidak tenggelam ketika dipadukan susu segar dan sirup gula aren.</p>
+              <div class="notes-list">
+                <span>Toffee</span>
+                <span>Heavy Body</span>
+                <span>Milk Friendly</span>
+              </div>
+              <div class="product-foot">
+                <div class="price">Rp 55.000 <small>/ 250 g</small></div>
+                <a class="btn btn-sm btn-outline-dark order-btn" data-product="Dampit Blend Kopi Susu 250g" href="#kontak">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-cat="green">
+            <div class="product-media">
+              <img src="assets/green-beans.jpg" alt="Green Bean Robusta Dampit Grade 1 Natural" loading="lazy" width="1152" height="864" />
+              <span class="media-badge badge-forest">Grade 1 · Natural</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="cat-label">Green Bean</span>
+                <span class="spec-pill">Screen 16–18 · KA 12%</span>
+              </div>
+              <h3>Green Bean Robusta Dampit</h3>
+              <p>Biji mentah pilihan untuk roaster dan kafe. Kadar air terjaga di 12%, defect rendah, ukuran seragam untuk profil sangrai konsisten.</p>
+              <div class="notes-list">
+                <span>Natural Dry</span>
+                <span>Low Defect</span>
+                <span>Roaster Ready</span>
+              </div>
+              <div class="product-foot">
+                <div class="price">Rp 95.000 <small>/ kg</small></div>
+                <a class="btn btn-sm btn-outline-dark order-btn" data-product="Green Bean Robusta Dampit 1kg" href="#kontak">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-cat="green">
+            <div class="product-media">
+              <img src="assets/dampit-semeru.jpg" alt="Green Bean Fine Robusta Honey Dampit" loading="lazy" width="1152" height="864" />
+              <span class="media-badge badge-forest">Fine Robusta · Honey</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="cat-label">Green Bean</span>
+                <span class="spec-pill">Petik Merah · Honey</span>
+              </div>
+              <h3>Green Bean Fine Robusta</h3>
+              <p>Lot terbatas 100% petik merah proses honey untuk menu signature kedai, kompetisi roasting, maupun single-origin robusta.</p>
+              <div class="notes-list">
+                <span>Micro-Lot</span>
+                <span>Sweet Finish</span>
+                <span>Clean Cup</span>
+              </div>
+              <div class="product-foot">
+                <div class="price">Rp 140.000 <small>/ kg</small></div>
+                <a class="btn btn-sm btn-outline-dark order-btn" data-product="Green Bean Fine Robusta 1kg" href="#kontak">Pesan</a>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
-      <form class="order-form reveal" id="orderForm">
-        <h3>Form Pemesanan</h3>
-        <label>Nama Lengkap<input type="text" name="nama" required placeholder="Nama Anda" /></label>
-        <label>Produk
-          <select name="produk" id="produkSelect" required>
-            <option>Robusta Dampit Natural Roasted Bean 250g</option>
-            <option>Fine Robusta Dampit 250g</option>
-            <option>Kopi Bubuk Dampit Tubruk 250g</option>
-            <option>Dampit Blend Kopi Susu 250g</option>
-            <option>Green Bean Robusta Dampit 1kg</option>
-            <option>Green Bean Fine Robusta 1kg</option>
-          </select>
-        </label>
-        <div class="form-row">
-          <label>Jumlah<input type="number" name="jumlah" min="1" value="1" required /></label>
-          <label>Gilingan
-            <select name="gilingan">
-              <option>Biji Utuh</option>
-              <option>Halus (Tubruk)</option>
-              <option>Sedang (V60)</option>
-              <option>Kasar (French Press)</option>
+    </section>
+
+    <!-- KEUNGGULAN & PROFIL RASA: Deep Semeru Forest Green Interactive Split -->
+    <section class="section section-forest" id="keunggulan">
+      <div class="container flavor-split">
+        <div class="pillars-col reveal">
+          <p class="eyebrow eyebrow-gold">Karakter Lereng Semeru</p>
+          <h2>Mengapa Robusta Dampit Begitu Berbeda</h2>
+          <p class="forest-lead">Bukan sekadar kopi pahit—ketinggian, mineral vulkanik, dan disiplin petik merah mengubah robusta menjadi sajian yang bersih dan berkarakter.</p>
+
+          <ol class="pillar-list">
+            <li>
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Tanah Vulkanik Semeru</h3>
+                <p>Kaya mineral alami dari abu vulkanik yang memberi kedalaman rasa cokelat gelap dan body kental.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Panen Petik Merah</h3>
+                <p>Hanya ceri matang sempurna yang dipetik agar rasa manis alami keluar tanpa sepat mentah.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>Kafein Alami &amp; Crema Tebal</h3>
+                <p>Kandungan kafein ±2× arabika dengan crema keemasan pekat—teman setia dari pagi hingga sore.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">04</span>
+              <div>
+                <h3>Fresh Roasted &amp; One-Way Valve</h3>
+                <p>Disangrai setelah pesanan masuk dan dikemas katup satu arah agar kesegaran aroma tetap terkunci.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Interactive Cupping & Flavor Radar Explorer -->
+        <div class="flavor-panel reveal" id="flavorExplorer">
+          <div class="flavor-panel-head">
+            <div>
+              <span class="mono-small">EKSPEDISI CUPPING</span>
+              <h3>Eksplorasi Profil Rasa</h3>
+            </div>
+            <div class="flavor-tabs" role="tablist" aria-label="Pilih varian untuk melihat profil rasa">
+              <button class="active" data-profile="natural" role="tab" aria-selected="true">Natural</button>
+              <button data-profile="honey" role="tab" aria-selected="false">Fine Honey</button>
+              <button data-profile="susu" role="tab" aria-selected="false">Kopi Susu</button>
+            </div>
+          </div>
+
+          <div class="radar-wrap">
+            <svg class="radar-svg" viewBox="0 0 280 250" role="img" aria-label="Diagram profil rasa Kopi Robusta Dampit">
+              <!-- Concentric pentagon guides -->
+              <polygon class="radar-ring" points="140,28 235,97 199,209 81,209 45,97" />
+              <polygon class="radar-ring" points="140,58 207,106 181,185 99,185 73,106" />
+              <polygon class="radar-ring" points="140,88 178,116 164,160 116,160 102,116" />
+              <!-- Axes -->
+              <line class="radar-axis" x1="140" y1="128" x2="140" y2="28" />
+              <line class="radar-axis" x1="140" y1="128" x2="235" y2="97" />
+              <line class="radar-axis" x1="140" y1="128" x2="199" y2="209" />
+              <line class="radar-axis" x1="140" y1="128" x2="81" y2="209" />
+              <line class="radar-axis" x1="140" y1="128" x2="45" y2="97" />
+              <!-- Dynamic data polygon -->
+              <polygon id="radarShape" class="radar-shape" points="140,38 221,102 181,185 107,173 121,122" />
+              <!-- Labels -->
+              <text x="140" y="18" text-anchor="middle">BODY</text>
+              <text x="246" y="100" text-anchor="start">COKELAT</text>
+              <text x="206" y="226" text-anchor="middle">PAHIT</text>
+              <text x="74" y="226" text-anchor="middle">MANIS</text>
+              <text x="34" y="100" text-anchor="end">ASAM</text>
+            </svg>
+          </div>
+
+          <p class="flavor-summary" id="flavorSummary">Karakter klasik Robusta Dampit Natural: body tebal, cokelat pekat dominan, dan aftertaste panjang.</p>
+
+          <div class="taste-bars" id="tasteBars">
+            <div class="taste-row"><span>Body</span><div class="bar"><i data-metric="body" style="width:90%"></i></div><em data-val="body">90</em></div>
+            <div class="taste-row"><span>Cokelat</span><div class="bar"><i data-metric="cokelat" style="width:85%"></i></div><em data-val="cokelat">85</em></div>
+            <div class="taste-row"><span>Pahit</span><div class="bar"><i data-metric="pahit" style="width:70%"></i></div><em data-val="pahit">70</em></div>
+            <div class="taste-row"><span>Manis</span><div class="bar"><i data-metric="manis" style="width:55%"></i></div><em data-val="manis">55</em></div>
+            <div class="taste-row"><span>Asam</span><div class="bar"><i data-metric="asam" style="width:20%"></i></div><em data-val="asam">20</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROSES PERJALANAN: Compact Dark Espresso Horizontal Strip -->
+    <section class="journey-strip" aria-label="Perjalanan biji kopi dari kebun ke cangkir">
+      <div class="container">
+        <div class="journey-grid reveal">
+          <div class="journey-item">
+            <span class="roman">I</span>
+            <h3>Petik Merah</h3>
+            <p>Hanya buah kopi merah penuh dari kebun rakyat lereng Semeru.</p>
+          </div>
+          <div class="journey-item">
+            <span class="roman">II</span>
+            <h3>Jemur Para-Para</h3>
+            <p>Pengeringan matahari higienis hingga kadar air stabil 12%.</p>
+          </div>
+          <div class="journey-item">
+            <span class="roman">III</span>
+            <h3>Sortasi Tangan</h3>
+            <p>Pemilahan manual biji cacat demi rasa bersih tanpa getir.</p>
+          </div>
+          <div class="journey-item">
+            <span class="roman">IV</span>
+            <h3>Sangrai Segar</h3>
+            <p>Roasting batch kecil sesuai profil untuk mengunci aroma.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA SEDUH: Warm Parchment Interactive Brew Lab -->
+    <section class="section section-parchment" id="seduh">
+      <div class="container">
+        <div class="brew-header reveal">
+          <div>
+            <p class="eyebrow">Panduan Barista Rumahan</p>
+            <h2>Racik Seduhan Robusta Dampit Terbaik</h2>
+          </div>
+          <div class="brew-tabs" id="brewTabs" role="tablist" aria-label="Pilih metode seduh">
+            <button class="active" data-brew="tubruk" role="tab" aria-selected="true">Kopi Tubruk</button>
+            <button data-brew="kopisusu" role="tab" aria-selected="false">Kopi Susu Aren</button>
+            <button data-brew="v60" role="tab" aria-selected="false">V60 Fine Robusta</button>
+          </div>
+        </div>
+
+        <div class="brew-layout">
+          <div class="brew-visual-col reveal">
+            <figure class="brew-photo">
+              <img src="assets/brew-table.jpg" alt="Seduhan kopi tubruk Dampit dengan gula aren dan teko kuningan di atas meja kayu jati" loading="lazy" width="1152" height="864" />
+            </figure>
+
+            <div class="brew-calculator">
+              <div class="calc-head">
+                <div>
+                  <span class="mono-small">KALKULATOR TAKARAN</span>
+                  <strong id="brewTitle">Kopi Tubruk ala Dampit</strong>
+                </div>
+                <div class="cup-switcher" aria-label="Jumlah cangkir">
+                  <button type="button" id="cupMinus" aria-label="Kurangi cangkir">−</button>
+                  <span><strong id="cupCount">1</strong> cangkir</span>
+                  <button type="button" id="cupPlus" aria-label="Tambah cangkir">+</button>
+                </div>
+              </div>
+              <div class="calc-specs">
+                <div>
+                  <span>Kopi</span>
+                  <strong id="specCoffee">14 g</strong>
+                </div>
+                <div>
+                  <span id="specLiquidLabel">Air Panas</span>
+                  <strong id="specLiquid">150 ml</strong>
+                </div>
+                <div>
+                  <span>Suhu</span>
+                  <strong id="specTemp">92°C</strong>
+                </div>
+                <div>
+                  <span>Gilingan</span>
+                  <strong id="specGrind">Halus</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="brew-steps-col reveal">
+            <ol class="brew-timeline" id="brewSteps">
+              <li>
+                <span class="step-idx">01</span>
+                <div>
+                  <h3>Takar Bubuk Kopi</h3>
+                  <p>Siapkan 14 g kopi bubuk halus (±2 sendok makan) ke dalam gelas keramik hangat untuk 150 ml air.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-idx">02</span>
+                <div>
+                  <h3>Siapkan Suhu Ideal</h3>
+                  <p>Didihkan air lalu diamkan ±30 detik hingga turun ke kisaran 90–94°C agar rasa cokelat tidak gosong.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-idx">03</span>
+                <div>
+                  <h3>Tuang &amp; Aduk Perlahan</h3>
+                  <p>Tuang air panas secara melingkar, lalu aduk lembut 3–4 kali hingga seluruh bubuk terendam merata.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-idx">04</span>
+                <div>
+                  <h3>Diamkan &amp; Nikmati</h3>
+                  <p>Tunggu 4 menit sampai ampas turun sempurna ke dasar gelas. Nikmati murni atau bersama irisan gula aren.</p>
+                </div>
+              </li>
+            </ol>
+            <p class="brew-tip" id="brewTip"><strong>Tips Dampit:</strong> Gunakan air mineral bersuhu 92°C dan hindari mengaduk lagi setelah ampas mengendap agar tegukan tetap bersih.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONI: Warm Linen Asymmetric Editorial Review Wall -->
+    <section class="section section-linen" id="testimoni">
+      <div class="container">
+        <div class="testi-header reveal">
+          <div>
+            <p class="eyebrow">Cerita Penikmat &amp; Mitra</p>
+            <h2>Dipercaya Kedai, Roaster, hingga Home Brewer</h2>
+          </div>
+          <div class="trust-stat">
+            <strong>4.9 / 5</strong>
+            <span>Dari penikmat &amp; kedai mitra seluruh Indonesia</span>
+          </div>
+        </div>
+
+        <div class="testi-wall">
+          <blockquote class="testi-card testi-featured reveal">
+            <div class="testi-top">
+              <span class="stars" aria-label="Rating 5 dari 5">★★★★★</span>
+              <span class="bought-tag">Dampit Blend Kopi Susu</span>
+            </div>
+            <p>“Body-nya tebal banget, cocok buat base kopi susu gula aren di kedai saya. Aromanya tetap kuat menembus susu, pelanggan banyak yang repeat order setiap minggu.”</p>
+            <footer>
+              <span class="avatar">AR</span>
+              <div>
+                <strong>Andi R.</strong>
+                <small>Pemilik Kedai Kopi · Malang</small>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testi-card reveal">
+            <div class="testi-top">
+              <span class="stars" aria-label="Rating 5 dari 5">★★★★★</span>
+              <span class="bought-tag">Fine Robusta Honey</span>
+            </div>
+            <p>“Fine robusta-nya bikin kaget—manis gula merah dan nutty, nggak pahit getir sama sekali waktu diseduh di V60. Benar-benar mengubah pandangan soal robusta!”</p>
+            <footer>
+              <span class="avatar avatar-sage">SN</span>
+              <div>
+                <strong>Sinta N.</strong>
+                <small>Home Brewer · Surabaya</small>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testi-card testi-stone reveal">
+            <div class="testi-top">
+              <span class="stars" aria-label="Rating 5 dari 5">★★★★★</span>
+              <span class="bought-tag">Green Bean Grade 1</span>
+            </div>
+            <p>“Green bean-nya konsisten, kadar air rapi, dan defect minim. Sudah langganan 6 bulan untuk pasokan house blend roastery kami di Jakarta.”</p>
+            <footer>
+              <span class="avatar avatar-dark">BW</span>
+              <div>
+                <strong>Budi W.</strong>
+                <small>Head Roaster · Jakarta</small>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK & ORDER: Deep Roast Mahogany Concierge Desk -->
+    <section class="section section-mahogany" id="kontak">
+      <div class="container order-grid">
+        <div class="order-info reveal">
+          <p class="eyebrow eyebrow-gold">Pesan Langsung dari Roastery</p>
+          <h2>Siap Mencicipi Robusta Dampit?</h2>
+          <p class="order-lead">Isi lembar pemesanan di samping untuk terhubung langsung ke WhatsApp kami. Melayani eceran rumahan maupun pasokan grosir kedai dan roastery ke seluruh Indonesia.</p>
+
+          <dl class="concierge-list">
+            <div>
+              <dt>Kebun &amp; Roastery</dt>
+              <dd>Kec. Dampit, Kabupaten Malang, Jawa Timur</dd>
+            </div>
+            <div>
+              <dt>WhatsApp Pemesanan</dt>
+              <dd>+62 812-3456-7890</dd>
+            </div>
+            <div>
+              <dt>Email Kemitraan</dt>
+              <dd>halo@robustadampit.id</dd>
+            </div>
+            <div>
+              <dt>Jadwal Sangrai &amp; Buka</dt>
+              <dd>Senin – Sabtu, 08.00 – 17.00 WIB</dd>
+            </div>
+          </dl>
+
+          <div class="wholesale-note">
+            <strong>Butuh suplai kedai atau sample green bean?</strong>
+            <p>Tersedia harga khusus kemitraan mulai pembelian 5 kg ke atas dengan profil sangrai custom sesuai resep kedai Anda.</p>
+          </div>
+        </div>
+
+        <form class="order-sheet reveal" id="orderForm">
+          <div class="sheet-head">
+            <h3>Lembar Pemesanan</h3>
+            <span class="mono-small">RESPON CEPAT VIA WA</span>
+          </div>
+
+          <label>Nama Lengkap
+            <input type="text" name="nama" required placeholder="Contoh: Raka Pratama" />
+          </label>
+
+          <label>Pilih Varian Kopi
+            <select name="produk" id="produkSelect" required>
+              <option value="Fine Robusta Dampit 250g" data-price="85000" data-type="roasted">Fine Robusta Dampit (250g) — Rp 85.000</option>
+              <option value="Robusta Dampit Natural Roasted Bean 250g" data-price="65000" data-type="roasted">Robusta Dampit Natural (250g) — Rp 65.000</option>
+              <option value="Kopi Bubuk Dampit Tubruk 250g" data-price="45000" data-type="bubuk">Kopi Bubuk Dampit Tubruk (250g) — Rp 45.000</option>
+              <option value="Dampit Blend Kopi Susu 250g" data-price="55000" data-type="bubuk">Dampit Blend Kopi Susu (250g) — Rp 55.000</option>
+              <option value="Green Bean Robusta Dampit 1kg" data-price="95000" data-type="green">Green Bean Robusta Dampit (1kg) — Rp 95.000</option>
+              <option value="Green Bean Fine Robusta 1kg" data-price="140000" data-type="green">Green Bean Fine Robusta (1kg) — Rp 140.000</option>
             </select>
           </label>
-        </div>
-        <label>Alamat Pengiriman<textarea name="alamat" rows="3" required placeholder="Alamat lengkap"></textarea></label>
-        <button type="submit" class="btn btn-block">Kirim via WhatsApp</button>
-      </form>
-    </div>
-  </section>
+
+          <div class="form-row">
+            <label>Jumlah
+              <div class="qty-control">
+                <button type="button" id="qtyMinus" aria-label="Kurangi jumlah">−</button>
+                <input type="number" name="jumlah" id="qtyInput" min="1" value="1" required />
+                <button type="button" id="qtyPlus" aria-label="Tambah jumlah">+</button>
+              </div>
+            </label>
+
+            <label>Pilihan Gilingan
+              <select name="gilingan" id="grindSelect">
+                <option value="Biji Utuh">Biji Utuh (Whole Bean)</option>
+                <option value="Halus (Tubruk)">Halus (Tubruk / Espresso)</option>
+                <option value="Sedang (V60)">Sedang (V60 / Pour Over)</option>
+                <option value="Kasar (French Press)">Kasar (French Press / Cold Brew)</option>
+              </select>
+            </label>
+          </div>
+
+          <label>Alamat Pengiriman
+            <textarea name="alamat" rows="3" required placeholder="Jalan, Kecamatan, Kota, dan Kode Pos"></textarea>
+          </label>
+
+          <div class="order-summary">
+            <span>Estimasi Subtotal</span>
+            <strong id="orderTotal">Rp 85.000</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Kirim Pesanan via WhatsApp →</button>
+        </form>
+      </div>
+    </section>
+  </main>
 
   <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <a href="#beranda" class="logo light"><span class="logo-bean"></span><span>Robusta<strong>Dampit</strong></span></a>
-      <p>© <span id="year"></span> Kopi Robusta Dampit. Dibuat dengan ☕ dari lereng Semeru.</p>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#beranda" class="logo">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+                <ellipse cx="16" cy="16" rx="10" ry="13.5" transform="rotate(28 16 16)" fill="currentColor"/>
+                <path d="M12.5 5.5C18.5 12.5 13.5 19.5 19.5 26.5" stroke="#120C09" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="logo-word">Robusta <em>Dampit</em></span>
+          </a>
+          <p>Menghubungkan hasil panen terbaik petani kopi Dampit di lereng Gunung Semeru langsung ke cangkir dan kedai kopi Anda.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jelajahi</h4>
+          <ul>
+            <li><a href="#tentang">Terroir Dampit</a></li>
+            <li><a href="#produk">Katalog Produk</a></li>
+            <li><a href="#keunggulan">Profil Rasa</a></li>
+            <li><a href="#seduh">Panduan Seduh</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Varian Utama</h4>
+          <ul>
+            <li><a href="#produk">Fine Robusta Honey</a></li>
+            <li><a href="#produk">Robusta Natural</a></li>
+            <li><a href="#produk">Kopi Bubuk Tubruk</a></li>
+            <li><a href="#produk">Green Bean Grade 1</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Asal Panen</h4>
+          <p class="mono-footer">8°12'S 112°45'E<br />Kec. Dampit, Malang<br />Jawa Timur, Indonesia</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Kopi Robusta Dampit. Disangrai dengan penuh ketelitian dari lereng Semeru.</p>
+        <a href="#beranda" class="back-link">Kembali ke atas ↑</a>
+      </div>
     </div>
   </footer>
 
   <a href="#beranda" class="to-top" id="toTop" aria-label="Kembali ke atas">↑</a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
